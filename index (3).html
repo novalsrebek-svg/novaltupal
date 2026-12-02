@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Profil pribadi Muhammad Noval Azeki, siswa kelas 12 TKJ.">
+  <title>Muhammad Noval Azeki | Personal Profile</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: rgba(20, 31, 50, .92);
+      --text: #f4f7fb;
+      --muted: #aab7ca;
+      --accent: #38bdf8;
+      --accent2: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(56,189,248,.18), transparent 38%),
+        radial-gradient(ellipse at 90% 85%, rgba(245,158,11,.13), transparent 34%),
+        var(--bg);
+      display: grid; place-items: center; padding: 28px 16px;
+    }
+    .card {
+      width: min(920px, 100%); overflow: hidden; border-radius: 28px;
+      background: var(--panel); border: 1px solid rgba(255,255,255,.12);
+      box-shadow: 0 24px 80px rgba(0,0,0,.38);
+      display: grid; grid-template-columns: minmax(250px, .85fr) 1.15fr;
+    }
+    .photo-wrap { min-height: 530px; background: #18263b; }
+    .photo-wrap img {
+      width: 100%; height: 100%; min-height: 530px; object-fit: cover;
+      object-position: center; display: block;
+    }
+    .content { padding: clamp(28px, 5vw, 54px); align-self: center; }
+    .eyebrow {
+      color: var(--accent); text-transform: uppercase; letter-spacing: .18em;
+      font-size: .76rem; font-weight: 800;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.05; margin: 14px 0 12px; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin: 0 0 30px; }
+    .details { display: grid; gap: 14px; }
+    .item {
+      padding: 16px 18px; border-radius: 16px;
+      background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.07);
+    }
+    .label { display: block; color: var(--muted); font-size: .78rem; margin-bottom: 5px; }
+    .value { font-weight: 700; font-size: 1.04rem; }
+    .hobbies { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 9px; }
+    .tag {
+      border-radius: 999px; padding: 8px 13px; font-size: .9rem; font-weight: 700;
+      background: rgba(56,189,248,.12); color: #a5e4ff; border: 1px solid rgba(56,189,248,.25);
+    }
+    .tag.gold { background: rgba(245,158,11,.12); color: #ffd58a; border-color: rgba(245,158,11,.25); }
+    footer { color: var(--muted); font-size: .82rem; margin-top: 28px; }
+    @media (max-width: 680px) {
+      .card { grid-template-columns: 1fr; }
+      .photo-wrap, .photo-wrap img { min-height: 340px; max-height: 430px; }
+      .content { padding: 30px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="photo-wrap">
+      <img src="foto-noval.webp" alt="Foto Muhammad Noval Azeki">
+    </div>
+    <section class="content">
+      <div class="eyebrow">Personal Profile</div>
+      <h1>Muhammad<br>Noval Azeki</h1>
+      <p class="subtitle">Kenalan dulu, ini profil singkat saya.</p>
+      <div class="details">
+        <div class="item">
+          <span class="label">Kelas</span>
+          <span class="value">12 TKJ</span>
+        </div>
+        <div class="item">
+          <span class="label">Cita-cita</span>
+          <span class="value">Menjadi pengusaha muda</span>
+        </div>
+        <div class="item">
+          <span class="label">Hobi</span>
+          <div class="hobbies">
+            <span class="tag">Racing dikit 🏁</span>
+            <span class="tag gold">Selebihnya mancing 🎣</span>
+          </div>
+        </div>
+      </div>
+      <footer>Terus belajar, terus berkembang, dan kejar cita-cita.</footer>
+    </section>
+  </main>
+</body>
+</html>
